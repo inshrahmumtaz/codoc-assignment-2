@@ -1,1 +1,5 @@
-console.log("Website Loaded");
+document.getElementById("learnBtn").addEventListener("click",function(){
+
+alert("Welcome to TechNova!");
+
+});
